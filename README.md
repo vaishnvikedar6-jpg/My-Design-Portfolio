@@ -4,13 +4,15 @@
 <p align="center">
   <strong>Designing meaningful digital experiences with clarity, creativity, and purpose.</strong>
 </p>
-     <p>https://vaishnvikedar6-jpg.github.io/My-Design-Portfolio/</p>
+  
 
 <p align="center">
   <img src="https://img.shields.io/badge/UI%2FUX-Design-A4122F?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Product-Design-8A1030?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Frontend-Development-6E0C26?style=for-the-badge" />
 </p>
+
+   <p>https://vaishnvikedar6-jpg.github.io/My-Design-Portfolio/</p>
 
 ## 👩‍💻 About Me
 
