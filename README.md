@@ -4,7 +4,7 @@
 <p align="center">
   <strong>Designing meaningful digital experiences with clarity, creativity, and purpose.</strong>
 </p>
-https://vaishnvikedar6-jpg.github.io/My-Design-Portfolio/
+     <p>https://vaishnvikedar6-jpg.github.io/My-Design-Portfolio/</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/UI%2FUX-Design-A4122F?style=for-the-badge" />
